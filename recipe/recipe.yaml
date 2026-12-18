@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: django-mptt
-  version: "0.23.0"
+  version: "0.23.1"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/django-mptt/django_mptt-${{ version }}.tar.gz
-  sha256: 01a4041458bbdb20b6f98ce0287c8dfe656753b244ee97d9265b1e77cdd6fd20
+  sha256: 89dbe40776854532f67c2a8bce9deb5a33ab82fd4cc1d9a2d1d0bf7584717e02
 
 build:
   number: 0
